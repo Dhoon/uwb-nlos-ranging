@@ -1,0 +1,7 @@
+# prepared arrays (prepare_indoor.py), ~360 MB
+prepared/
+# models and predictions
+runs/
+*_console.txt
+__pycache__/
+*.pyc
